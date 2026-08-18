@@ -3,6 +3,6 @@ const app = express();
 
 app.get('/', (req, res) => res.send('Calmecac Ops API Active'));
 
-// WIP: Cambios rápidos en main sin revisar
-const PORT = process.env.PORT || 3000;
-app.listen(PORT);
+// Parche oficial de producción
+const PORT = process.env.PORT || 8080;
+app.listen(PORT, () => console.log('Running on production port'));
